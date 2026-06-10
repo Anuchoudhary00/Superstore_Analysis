@@ -39,11 +39,11 @@ Seasonal demand and promotional activities contribute to higher sales during Nov
 
 
 5. Key Recommendations for Management: 
-1. Focus on expanding business operations in the West Region to maximize revenue growth.
-2. Increase investment in Technology products as they generate the highest profits.
-3. Implement controlled discount strategies to maintain healthy profit margins.
-4. Develop targeted marketing campaigns for lower-performing regions to improve sales performance.
-5. Prepare inventory and promotional strategies before peak sales months such as November and December.
+1 Focus on expanding business operations in the West Region to maximize revenue growth.
+2 Increase investment in Technology products as they generate the highest profits.
+3 Implement controlled discount strategies to maintain healthy profit margins.
+4 Develop targeted marketing campaigns for lower-performing regions to improve sales performance.
+5 Prepare inventory and promotional strategies before peak sales months such as November and December.
 
 Conclusion
 The analysis indicates that the West Region is the highest revenue-generating region, while Technology is the most profitable product category. Discounts significantly influence profitability, and careful discount management is necessary to maintain business growth. By focusing on profitable products, high-performing regions, and effective sales strategies, the company can improve both revenue and profitability in the future.
